@@ -1,0 +1,1399 @@
+2025-05-14 10:22:15,742 - Loaded 4 student records into cache
+2025-05-14 10:22:16,127 - Detected faces: 2
+2025-05-14 10:22:16,135 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 70
+2025-05-14 10:22:16,135 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:16,135 - Low confidence (70) for std_id: 1
+2025-05-14 10:22:16,143 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 72
+2025-05-14 10:22:16,144 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:16,144 - Low confidence (72) for std_id: 1
+2025-05-14 10:22:16,215 - Detected faces: 2
+2025-05-14 10:22:16,222 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 71
+2025-05-14 10:22:16,222 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:16,222 - Low confidence (71) for std_id: 1
+2025-05-14 10:22:16,230 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 72
+2025-05-14 10:22:16,230 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:16,230 - Low confidence (72) for std_id: 1
+2025-05-14 10:22:16,252 - Detected faces: 2
+2025-05-14 10:22:16,259 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 73
+2025-05-14 10:22:16,259 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:16,260 - Low confidence (73) for std_id: 1
+2025-05-14 10:22:16,267 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 76
+2025-05-14 10:22:16,267 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:16,267 - Low confidence (76) for std_id: 1
+2025-05-14 10:22:16,319 - Detected faces: 2
+2025-05-14 10:22:16,325 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 73
+2025-05-14 10:22:16,325 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:16,325 - Low confidence (73) for std_id: 1
+2025-05-14 10:22:16,332 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 75
+2025-05-14 10:22:16,332 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:16,333 - Low confidence (75) for std_id: 1
+2025-05-14 10:22:16,387 - Detected faces: 2
+2025-05-14 10:22:16,394 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 73
+2025-05-14 10:22:16,394 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:16,394 - Low confidence (73) for std_id: 1
+2025-05-14 10:22:16,401 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 75
+2025-05-14 10:22:16,401 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:16,402 - Low confidence (75) for std_id: 1
+2025-05-14 10:22:16,453 - Detected faces: 2
+2025-05-14 10:22:16,460 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 75
+2025-05-14 10:22:16,461 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:16,461 - Low confidence (75) for std_id: 1
+2025-05-14 10:22:16,468 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:16,468 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:16,468 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:16,534 - Detected faces: 2
+2025-05-14 10:22:16,541 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 75
+2025-05-14 10:22:16,542 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:16,542 - Low confidence (75) for std_id: 1
+2025-05-14 10:22:16,549 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:16,550 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:16,550 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:16,600 - Detected faces: 2
+2025-05-14 10:22:16,610 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:16,611 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:16,611 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:16,620 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:16,621 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:16,621 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:16,672 - Detected faces: 2
+2025-05-14 10:22:16,680 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 76
+2025-05-14 10:22:16,680 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:16,680 - Low confidence (76) for std_id: 1
+2025-05-14 10:22:16,688 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 75
+2025-05-14 10:22:16,688 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:16,689 - Low confidence (75) for std_id: 1
+2025-05-14 10:22:16,728 - Detected faces: 2
+2025-05-14 10:22:16,736 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 76
+2025-05-14 10:22:16,737 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:16,737 - Low confidence (76) for std_id: 1
+2025-05-14 10:22:16,744 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:16,744 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:16,745 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:16,801 - Detected faces: 2
+2025-05-14 10:22:16,812 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 76
+2025-05-14 10:22:16,813 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:16,813 - Low confidence (76) for std_id: 1
+2025-05-14 10:22:16,819 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 73
+2025-05-14 10:22:16,820 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:16,820 - Low confidence (73) for std_id: 1
+2025-05-14 10:22:16,854 - Detected faces: 1
+2025-05-14 10:22:16,861 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 77
+2025-05-14 10:22:16,862 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:16,862 - Low confidence (77) for std_id: 1
+2025-05-14 10:22:16,925 - Detected faces: 1
+2025-05-14 10:22:16,932 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 76
+2025-05-14 10:22:16,932 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:16,932 - Low confidence (76) for std_id: 1
+2025-05-14 10:22:16,994 - Detected faces: 1
+2025-05-14 10:22:17,001 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 79
+2025-05-14 10:22:17,001 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:17,002 - Low confidence (79) for std_id: 1
+2025-05-14 10:22:17,059 - Detected faces: 1
+2025-05-14 10:22:17,070 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 78
+2025-05-14 10:22:17,070 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:17,071 - Low confidence (78) for std_id: 1
+2025-05-14 10:22:17,115 - Detected faces: 1
+2025-05-14 10:22:17,124 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 78
+2025-05-14 10:22:17,125 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:17,125 - Low confidence (78) for std_id: 1
+2025-05-14 10:22:17,196 - Detected faces: 1
+2025-05-14 10:22:17,207 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 77
+2025-05-14 10:22:17,207 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:17,208 - Low confidence (77) for std_id: 1
+2025-05-14 10:22:17,313 - Detected faces: 1
+2025-05-14 10:22:17,321 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 79
+2025-05-14 10:22:17,321 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:17,322 - Low confidence (79) for std_id: 1
+2025-05-14 10:22:17,445 - Detected faces: 1
+2025-05-14 10:22:17,452 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 79
+2025-05-14 10:22:17,452 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:17,452 - Low confidence (79) for std_id: 1
+2025-05-14 10:22:17,581 - Detected faces: 1
+2025-05-14 10:22:17,590 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 78
+2025-05-14 10:22:17,590 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:17,591 - Low confidence (78) for std_id: 1
+2025-05-14 10:22:17,713 - Detected faces: 1
+2025-05-14 10:22:17,723 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 78
+2025-05-14 10:22:17,724 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:17,724 - Low confidence (78) for std_id: 1
+2025-05-14 10:22:17,840 - Detected faces: 1
+2025-05-14 10:22:17,852 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 78
+2025-05-14 10:22:17,852 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:17,853 - Low confidence (78) for std_id: 1
+2025-05-14 10:22:17,972 - Detected faces: 1
+2025-05-14 10:22:17,979 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 77
+2025-05-14 10:22:17,980 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:17,980 - Low confidence (77) for std_id: 1
+2025-05-14 10:22:18,114 - Detected faces: 1
+2025-05-14 10:22:18,123 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 79
+2025-05-14 10:22:18,123 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:18,124 - Low confidence (79) for std_id: 1
+2025-05-14 10:22:18,240 - Detected faces: 1
+2025-05-14 10:22:18,247 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 79
+2025-05-14 10:22:18,248 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:18,248 - Low confidence (79) for std_id: 1
+2025-05-14 10:22:18,379 - Detected faces: 1
+2025-05-14 10:22:18,388 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 76
+2025-05-14 10:22:18,388 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:18,389 - Low confidence (76) for std_id: 1
+2025-05-14 10:22:18,505 - Detected faces: 1
+2025-05-14 10:22:18,514 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 76
+2025-05-14 10:22:18,514 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:18,515 - Low confidence (76) for std_id: 1
+2025-05-14 10:22:18,645 - Detected faces: 1
+2025-05-14 10:22:18,658 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 77
+2025-05-14 10:22:18,658 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:18,659 - Low confidence (77) for std_id: 1
+2025-05-14 10:22:18,768 - Detected faces: 1
+2025-05-14 10:22:18,775 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 77
+2025-05-14 10:22:18,775 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:18,776 - Low confidence (77) for std_id: 1
+2025-05-14 10:22:18,899 - Detected faces: 1
+2025-05-14 10:22:18,909 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:18,909 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:18,910 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:19,034 - Detected faces: 1
+2025-05-14 10:22:19,042 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 77
+2025-05-14 10:22:19,042 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:19,043 - Low confidence (77) for std_id: 1
+2025-05-14 10:22:19,166 - Detected faces: 1
+2025-05-14 10:22:19,173 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 75
+2025-05-14 10:22:19,174 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:19,174 - Low confidence (75) for std_id: 1
+2025-05-14 10:22:19,296 - Detected faces: 1
+2025-05-14 10:22:19,304 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 80
+2025-05-14 10:22:19,304 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:19,305 - Low confidence (80) for std_id: 1
+2025-05-14 10:22:19,430 - Detected faces: 1
+2025-05-14 10:22:19,440 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 82
+2025-05-14 10:22:19,441 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:19,441 - Low confidence (82) for std_id: 1
+2025-05-14 10:22:19,563 - Detected faces: 1
+2025-05-14 10:22:19,577 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 83
+2025-05-14 10:22:19,577 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:19,577 - Low confidence (83) for std_id: 1
+2025-05-14 10:22:19,694 - Detected faces: 1
+2025-05-14 10:22:19,705 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 82
+2025-05-14 10:22:19,705 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:19,706 - Low confidence (82) for std_id: 1
+2025-05-14 10:22:19,826 - Detected faces: 1
+2025-05-14 10:22:19,843 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 82
+2025-05-14 10:22:19,843 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:19,844 - Low confidence (82) for std_id: 1
+2025-05-14 10:22:19,957 - Detected faces: 1
+2025-05-14 10:22:19,970 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 84
+2025-05-14 10:22:19,970 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:19,970 - Low confidence (84) for std_id: 1
+2025-05-14 10:22:20,088 - Detected faces: 1
+2025-05-14 10:22:20,098 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 83
+2025-05-14 10:22:20,098 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:20,098 - Low confidence (83) for std_id: 1
+2025-05-14 10:22:20,218 - Detected faces: 0
+2025-05-14 10:22:20,352 - Detected faces: 0
+2025-05-14 10:22:20,482 - Detected faces: 0
+2025-05-14 10:22:20,615 - Detected faces: 0
+2025-05-14 10:22:20,747 - Detected faces: 0
+2025-05-14 10:22:20,879 - Detected faces: 1
+2025-05-14 10:22:20,890 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 81
+2025-05-14 10:22:20,890 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:20,890 - Low confidence (81) for std_id: 1
+2025-05-14 10:22:21,013 - Detected faces: 1
+2025-05-14 10:22:21,022 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 81
+2025-05-14 10:22:21,023 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:21,023 - Low confidence (81) for std_id: 1
+2025-05-14 10:22:21,144 - Detected faces: 1
+2025-05-14 10:22:21,154 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 81
+2025-05-14 10:22:21,154 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:21,154 - Low confidence (81) for std_id: 1
+2025-05-14 10:22:21,278 - Detected faces: 0
+2025-05-14 10:22:21,410 - Detected faces: 0
+2025-05-14 10:22:21,539 - Detected faces: 0
+2025-05-14 10:22:21,671 - Detected faces: 0
+2025-05-14 10:22:21,804 - Detected faces: 1
+2025-05-14 10:22:21,810 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 66
+2025-05-14 10:22:21,810 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:21,811 - Low confidence (66) for std_id: 1
+2025-05-14 10:22:21,935 - Detected faces: 1
+2025-05-14 10:22:21,941 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 72
+2025-05-14 10:22:21,941 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:21,942 - Low confidence (72) for std_id: 1
+2025-05-14 10:22:22,017 - Detected faces: 1
+2025-05-14 10:22:22,023 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 75
+2025-05-14 10:22:22,023 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:22,023 - Low confidence (75) for std_id: 1
+2025-05-14 10:22:22,080 - Detected faces: 1
+2025-05-14 10:22:22,086 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 76
+2025-05-14 10:22:22,086 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:22,087 - Low confidence (76) for std_id: 1
+2025-05-14 10:22:22,148 - Detected faces: 1
+2025-05-14 10:22:22,154 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 76
+2025-05-14 10:22:22,154 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:22,155 - Low confidence (76) for std_id: 1
+2025-05-14 10:22:22,213 - Detected faces: 1
+2025-05-14 10:22:22,218 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 76
+2025-05-14 10:22:22,218 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:22,219 - Low confidence (76) for std_id: 1
+2025-05-14 10:22:22,280 - Detected faces: 1
+2025-05-14 10:22:22,285 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 76
+2025-05-14 10:22:22,286 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:22,286 - Low confidence (76) for std_id: 1
+2025-05-14 10:22:22,348 - Detected faces: 1
+2025-05-14 10:22:22,358 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 76
+2025-05-14 10:22:22,358 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:22,359 - Low confidence (76) for std_id: 1
+2025-05-14 10:22:22,414 - Detected faces: 1
+2025-05-14 10:22:22,420 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 75
+2025-05-14 10:22:22,420 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:22,420 - Low confidence (75) for std_id: 1
+2025-05-14 10:22:22,481 - Detected faces: 1
+2025-05-14 10:22:22,491 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:22,491 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:22,491 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:22,544 - Detected faces: 1
+2025-05-14 10:22:22,550 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:22,551 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:22,551 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:22,615 - Detected faces: 1
+2025-05-14 10:22:22,621 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 73
+2025-05-14 10:22:22,621 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:22,622 - Low confidence (73) for std_id: 1
+2025-05-14 10:22:22,680 - Detected faces: 1
+2025-05-14 10:22:22,686 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 72
+2025-05-14 10:22:22,686 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:22,687 - Low confidence (72) for std_id: 1
+2025-05-14 10:22:22,746 - Detected faces: 1
+2025-05-14 10:22:22,752 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 73
+2025-05-14 10:22:22,752 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:22,753 - Low confidence (73) for std_id: 1
+2025-05-14 10:22:22,814 - Detected faces: 1
+2025-05-14 10:22:22,822 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 72
+2025-05-14 10:22:22,822 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:22,822 - Low confidence (72) for std_id: 1
+2025-05-14 10:22:22,877 - Detected faces: 1
+2025-05-14 10:22:22,887 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 73
+2025-05-14 10:22:22,887 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:22,888 - Low confidence (73) for std_id: 1
+2025-05-14 10:22:22,946 - Detected faces: 1
+2025-05-14 10:22:22,952 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 73
+2025-05-14 10:22:22,952 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:22,953 - Low confidence (73) for std_id: 1
+2025-05-14 10:22:23,014 - Detected faces: 1
+2025-05-14 10:22:23,023 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 73
+2025-05-14 10:22:23,023 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:23,023 - Low confidence (73) for std_id: 1
+2025-05-14 10:22:23,075 - Detected faces: 1
+2025-05-14 10:22:23,081 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 73
+2025-05-14 10:22:23,082 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:23,082 - Low confidence (73) for std_id: 1
+2025-05-14 10:22:23,147 - Detected faces: 1
+2025-05-14 10:22:23,153 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 71
+2025-05-14 10:22:23,153 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:23,153 - Low confidence (71) for std_id: 1
+2025-05-14 10:22:23,213 - Detected faces: 1
+2025-05-14 10:22:23,219 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 73
+2025-05-14 10:22:23,219 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:23,220 - Low confidence (73) for std_id: 1
+2025-05-14 10:22:23,279 - Detected faces: 1
+2025-05-14 10:22:23,285 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 72
+2025-05-14 10:22:23,286 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:23,286 - Low confidence (72) for std_id: 1
+2025-05-14 10:22:23,346 - Detected faces: 1
+2025-05-14 10:22:23,351 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:23,352 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:23,352 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:23,409 - Detected faces: 1
+2025-05-14 10:22:23,414 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 73
+2025-05-14 10:22:23,415 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:23,415 - Low confidence (73) for std_id: 1
+2025-05-14 10:22:23,477 - Detected faces: 1
+2025-05-14 10:22:23,483 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:23,483 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:23,483 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:23,546 - Detected faces: 1
+2025-05-14 10:22:23,551 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 73
+2025-05-14 10:22:23,552 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:23,552 - Low confidence (73) for std_id: 1
+2025-05-14 10:22:23,610 - Detected faces: 1
+2025-05-14 10:22:23,616 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 73
+2025-05-14 10:22:23,617 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:23,617 - Low confidence (73) for std_id: 1
+2025-05-14 10:22:23,664 - Detected faces: 1
+2025-05-14 10:22:23,674 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 73
+2025-05-14 10:22:23,674 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:23,674 - Low confidence (73) for std_id: 1
+2025-05-14 10:22:23,744 - Detected faces: 1
+2025-05-14 10:22:23,753 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 73
+2025-05-14 10:22:23,753 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:23,753 - Low confidence (73) for std_id: 1
+2025-05-14 10:22:23,810 - Detected faces: 1
+2025-05-14 10:22:23,819 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 71
+2025-05-14 10:22:23,820 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:23,820 - Low confidence (71) for std_id: 1
+2025-05-14 10:22:23,875 - Detected faces: 0
+2025-05-14 10:22:23,943 - Detected faces: 0
+2025-05-14 10:22:24,012 - Detected faces: 0
+2025-05-14 10:22:24,079 - Detected faces: 0
+2025-05-14 10:22:24,142 - Detected faces: 0
+2025-05-14 10:22:24,212 - Detected faces: 0
+2025-05-14 10:22:24,272 - Detected faces: 0
+2025-05-14 10:22:24,344 - Detected faces: 0
+2025-05-14 10:22:24,411 - Detected faces: 0
+2025-05-14 10:22:24,474 - Detected faces: 0
+2025-05-14 10:22:24,543 - Detected faces: 0
+2025-05-14 10:22:24,604 - Detected faces: 0
+2025-05-14 10:22:24,674 - Detected faces: 0
+2025-05-14 10:22:24,741 - Detected faces: 0
+2025-05-14 10:22:24,807 - Detected faces: 0
+2025-05-14 10:22:24,875 - Detected faces: 0
+2025-05-14 10:22:24,943 - Detected faces: 0
+2025-05-14 10:22:25,008 - Detected faces: 0
+2025-05-14 10:22:25,076 - Detected faces: 0
+2025-05-14 10:22:25,136 - Detected faces: 0
+2025-05-14 10:22:25,202 - Detected faces: 0
+2025-05-14 10:22:25,271 - Detected faces: 0
+2025-05-14 10:22:25,337 - Detected faces: 0
+2025-05-14 10:22:25,406 - Detected faces: 0
+2025-05-14 10:22:25,468 - Detected faces: 0
+2025-05-14 10:22:25,537 - Detected faces: 0
+2025-05-14 10:22:25,607 - Detected faces: 0
+2025-05-14 10:22:25,670 - Detected faces: 1
+2025-05-14 10:22:25,677 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 78
+2025-05-14 10:22:25,677 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:25,677 - Low confidence (78) for std_id: 1
+2025-05-14 10:22:25,737 - Detected faces: 1
+2025-05-14 10:22:25,748 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 78
+2025-05-14 10:22:25,749 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:25,749 - Low confidence (78) for std_id: 1
+2025-05-14 10:22:25,801 - Detected faces: 1
+2025-05-14 10:22:25,807 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 79
+2025-05-14 10:22:25,807 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:25,808 - Low confidence (79) for std_id: 1
+2025-05-14 10:22:25,867 - Detected faces: 1
+2025-05-14 10:22:25,873 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 77
+2025-05-14 10:22:25,873 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:25,874 - Low confidence (77) for std_id: 1
+2025-05-14 10:22:25,935 - Detected faces: 0
+2025-05-14 10:22:26,006 - Detected faces: 0
+2025-05-14 10:22:26,073 - Detected faces: 1
+2025-05-14 10:22:26,081 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 73
+2025-05-14 10:22:26,081 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:26,081 - Low confidence (73) for std_id: 1
+2025-05-14 10:22:26,136 - Detected faces: 1
+2025-05-14 10:22:26,147 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 72
+2025-05-14 10:22:26,147 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:26,148 - Low confidence (72) for std_id: 1
+2025-05-14 10:22:26,203 - Detected faces: 1
+2025-05-14 10:22:26,210 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:26,210 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:26,211 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:26,272 - Detected faces: 1
+2025-05-14 10:22:26,283 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 75
+2025-05-14 10:22:26,284 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:26,284 - Low confidence (75) for std_id: 1
+2025-05-14 10:22:26,334 - Detected faces: 1
+2025-05-14 10:22:26,344 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 76
+2025-05-14 10:22:26,344 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:26,344 - Low confidence (76) for std_id: 1
+2025-05-14 10:22:26,403 - Detected faces: 1
+2025-05-14 10:22:26,410 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:26,410 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:26,411 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:26,470 - Detected faces: 1
+2025-05-14 10:22:26,477 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 75
+2025-05-14 10:22:26,477 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:26,477 - Low confidence (75) for std_id: 1
+2025-05-14 10:22:26,533 - Detected faces: 1
+2025-05-14 10:22:26,540 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 75
+2025-05-14 10:22:26,540 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:26,541 - Low confidence (75) for std_id: 1
+2025-05-14 10:22:26,602 - Detected faces: 1
+2025-05-14 10:22:26,609 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 75
+2025-05-14 10:22:26,610 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:26,610 - Low confidence (75) for std_id: 1
+2025-05-14 10:22:26,671 - Detected faces: 1
+2025-05-14 10:22:26,678 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 76
+2025-05-14 10:22:26,679 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:26,679 - Low confidence (76) for std_id: 1
+2025-05-14 10:22:26,735 - Detected faces: 1
+2025-05-14 10:22:26,742 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 75
+2025-05-14 10:22:26,743 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:26,743 - Low confidence (75) for std_id: 1
+2025-05-14 10:22:26,803 - Detected faces: 1
+2025-05-14 10:22:26,810 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 76
+2025-05-14 10:22:26,811 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:26,811 - Low confidence (76) for std_id: 1
+2025-05-14 10:22:26,866 - Detected faces: 1
+2025-05-14 10:22:26,874 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 76
+2025-05-14 10:22:26,874 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:26,874 - Low confidence (76) for std_id: 1
+2025-05-14 10:22:26,934 - Detected faces: 1
+2025-05-14 10:22:26,941 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 76
+2025-05-14 10:22:26,942 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:26,942 - Low confidence (76) for std_id: 1
+2025-05-14 10:22:27,004 - Detected faces: 1
+2025-05-14 10:22:27,013 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 75
+2025-05-14 10:22:27,013 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:27,014 - Low confidence (75) for std_id: 1
+2025-05-14 10:22:27,065 - Detected faces: 1
+2025-05-14 10:22:27,073 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:27,073 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:27,074 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:27,137 - Detected faces: 0
+2025-05-14 10:22:27,202 - Detected faces: 0
+2025-05-14 10:22:27,267 - Detected faces: 0
+2025-05-14 10:22:27,339 - Detected faces: 0
+2025-05-14 10:22:27,401 - Detected faces: 0
+2025-05-14 10:22:27,461 - Detected faces: 0
+2025-05-14 10:22:27,533 - Detected faces: 0
+2025-05-14 10:22:27,601 - Detected faces: 0
+2025-05-14 10:22:27,671 - Detected faces: 0
+2025-05-14 10:22:27,732 - Detected faces: 0
+2025-05-14 10:22:27,807 - Detected faces: 0
+2025-05-14 10:22:27,870 - Detected faces: 0
+2025-05-14 10:22:27,919 - Detected faces: 0
+2025-05-14 10:22:28,002 - Detected faces: 0
+2025-05-14 10:22:28,064 - Detected faces: 0
+2025-05-14 10:22:28,134 - Detected faces: 0
+2025-05-14 10:22:28,202 - Detected faces: 0
+2025-05-14 10:22:28,265 - Detected faces: 0
+2025-05-14 10:22:28,335 - Detected faces: 0
+2025-05-14 10:22:28,398 - Detected faces: 0
+2025-05-14 10:22:28,467 - Detected faces: 0
+2025-05-14 10:22:28,534 - Detected faces: 0
+2025-05-14 10:22:28,595 - Detected faces: 0
+2025-05-14 10:22:28,665 - Detected faces: 0
+2025-05-14 10:22:28,733 - Detected faces: 0
+2025-05-14 10:22:28,796 - Detected faces: 0
+2025-05-14 10:22:28,864 - Detected faces: 0
+2025-05-14 10:22:28,926 - Detected faces: 0
+2025-05-14 10:22:28,996 - Detected faces: 0
+2025-05-14 10:22:29,065 - Detected faces: 0
+2025-05-14 10:22:29,127 - Detected faces: 0
+2025-05-14 10:22:29,194 - Detected faces: 0
+2025-05-14 10:22:29,261 - Detected faces: 0
+2025-05-14 10:22:29,328 - Detected faces: 0
+2025-05-14 10:22:29,391 - Detected faces: 0
+2025-05-14 10:22:29,461 - Detected faces: 1
+2025-05-14 10:22:29,468 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 72
+2025-05-14 10:22:29,468 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:29,468 - Low confidence (72) for std_id: 1
+2025-05-14 10:22:29,524 - Detected faces: 1
+2025-05-14 10:22:29,535 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 72
+2025-05-14 10:22:29,535 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:29,536 - Low confidence (72) for std_id: 1
+2025-05-14 10:22:29,593 - Detected faces: 1
+2025-05-14 10:22:29,599 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 73
+2025-05-14 10:22:29,599 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:29,600 - Low confidence (73) for std_id: 1
+2025-05-14 10:22:29,657 - Detected faces: 1
+2025-05-14 10:22:29,664 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 73
+2025-05-14 10:22:29,665 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:29,665 - Low confidence (73) for std_id: 1
+2025-05-14 10:22:29,709 - Detected faces: 1
+2025-05-14 10:22:29,716 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 72
+2025-05-14 10:22:29,717 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:29,717 - Low confidence (72) for std_id: 1
+2025-05-14 10:22:29,803 - Detected faces: 1
+2025-05-14 10:22:29,811 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 72
+2025-05-14 10:22:29,811 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:29,812 - Low confidence (72) for std_id: 1
+2025-05-14 10:22:29,855 - Detected faces: 1
+2025-05-14 10:22:29,862 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 73
+2025-05-14 10:22:29,862 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:29,863 - Low confidence (73) for std_id: 1
+2025-05-14 10:22:29,924 - Detected faces: 1
+2025-05-14 10:22:29,931 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 73
+2025-05-14 10:22:29,931 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:29,931 - Low confidence (73) for std_id: 1
+2025-05-14 10:22:29,995 - Detected faces: 1
+2025-05-14 10:22:30,002 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 73
+2025-05-14 10:22:30,002 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:30,003 - Low confidence (73) for std_id: 1
+2025-05-14 10:22:30,057 - Detected faces: 1
+2025-05-14 10:22:30,066 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 72
+2025-05-14 10:22:30,067 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:30,067 - Low confidence (72) for std_id: 1
+2025-05-14 10:22:30,119 - Detected faces: 1
+2025-05-14 10:22:30,126 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 72
+2025-05-14 10:22:30,126 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:30,127 - Low confidence (72) for std_id: 1
+2025-05-14 10:22:30,192 - Detected faces: 1
+2025-05-14 10:22:30,198 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 72
+2025-05-14 10:22:30,199 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:30,199 - Low confidence (72) for std_id: 1
+2025-05-14 10:22:30,258 - Detected faces: 1
+2025-05-14 10:22:30,264 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 73
+2025-05-14 10:22:30,265 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:30,265 - Low confidence (73) for std_id: 1
+2025-05-14 10:22:30,322 - Detected faces: 0
+2025-05-14 10:22:30,395 - Detected faces: 0
+2025-05-14 10:22:30,460 - Detected faces: 0
+2025-05-14 10:22:30,523 - Detected faces: 0
+2025-05-14 10:22:30,592 - Detected faces: 0
+2025-05-14 10:22:30,657 - Detected faces: 0
+2025-05-14 10:22:30,723 - Detected faces: 0
+2025-05-14 10:22:30,790 - Detected faces: 0
+2025-05-14 10:22:30,854 - Detected faces: 0
+2025-05-14 10:22:30,922 - Detected faces: 0
+2025-05-14 10:22:30,990 - Detected faces: 0
+2025-05-14 10:22:31,056 - Detected faces: 0
+2025-05-14 10:22:31,124 - Detected faces: 0
+2025-05-14 10:22:31,186 - Detected faces: 0
+2025-05-14 10:22:31,253 - Detected faces: 0
+2025-05-14 10:22:31,323 - Detected faces: 0
+2025-05-14 10:22:31,386 - Detected faces: 0
+2025-05-14 10:22:31,456 - Detected faces: 0
+2025-05-14 10:22:31,522 - Detected faces: 0
+2025-05-14 10:22:31,591 - Detected faces: 0
+2025-05-14 10:22:31,654 - Detected faces: 1
+2025-05-14 10:22:31,664 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 71
+2025-05-14 10:22:31,665 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:31,665 - Low confidence (71) for std_id: 1
+2025-05-14 10:22:31,717 - Detected faces: 0
+2025-05-14 10:22:31,791 - Detected faces: 0
+2025-05-14 10:22:31,854 - Detected faces: 1
+2025-05-14 10:22:31,863 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:31,864 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:31,864 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:31,920 - Detected faces: 1
+2025-05-14 10:22:31,927 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:31,927 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:31,927 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:31,985 - Detected faces: 1
+2025-05-14 10:22:31,993 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:31,993 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:31,994 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:32,034 - Detected faces: 1
+2025-05-14 10:22:32,040 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:32,041 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:32,041 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:32,122 - Detected faces: 1
+2025-05-14 10:22:32,130 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 75
+2025-05-14 10:22:32,130 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:32,130 - Low confidence (75) for std_id: 1
+2025-05-14 10:22:32,179 - Detected faces: 1
+2025-05-14 10:22:32,186 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:32,186 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:32,187 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:32,254 - Detected faces: 1
+2025-05-14 10:22:32,263 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 76
+2025-05-14 10:22:32,263 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:32,264 - Low confidence (76) for std_id: 1
+2025-05-14 10:22:32,321 - Detected faces: 1
+2025-05-14 10:22:32,330 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 75
+2025-05-14 10:22:32,330 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:32,330 - Low confidence (75) for std_id: 1
+2025-05-14 10:22:32,382 - Detected faces: 1
+2025-05-14 10:22:32,389 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 75
+2025-05-14 10:22:32,389 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:32,389 - Low confidence (75) for std_id: 1
+2025-05-14 10:22:32,449 - Detected faces: 1
+2025-05-14 10:22:32,456 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 76
+2025-05-14 10:22:32,457 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:32,457 - Low confidence (76) for std_id: 1
+2025-05-14 10:22:32,520 - Detected faces: 1
+2025-05-14 10:22:32,527 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:32,528 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:32,528 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:32,582 - Detected faces: 1
+2025-05-14 10:22:32,589 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 75
+2025-05-14 10:22:32,590 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:32,590 - Low confidence (75) for std_id: 1
+2025-05-14 10:22:32,652 - Detected faces: 1
+2025-05-14 10:22:32,661 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:32,661 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:32,661 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:32,713 - Detected faces: 1
+2025-05-14 10:22:32,720 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 75
+2025-05-14 10:22:32,721 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:32,721 - Low confidence (75) for std_id: 1
+2025-05-14 10:22:32,783 - Detected faces: 1
+2025-05-14 10:22:32,790 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:32,790 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:32,790 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:32,852 - Detected faces: 1
+2025-05-14 10:22:32,861 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:32,862 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:32,862 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:32,914 - Detected faces: 1
+2025-05-14 10:22:32,921 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:32,922 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:32,922 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:32,983 - Detected faces: 1
+2025-05-14 10:22:32,990 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:32,990 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:32,991 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:33,044 - Detected faces: 1
+2025-05-14 10:22:33,051 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:33,051 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:33,052 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:33,115 - Detected faces: 1
+2025-05-14 10:22:33,123 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 75
+2025-05-14 10:22:33,123 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:33,124 - Low confidence (75) for std_id: 1
+2025-05-14 10:22:33,184 - Detected faces: 1
+2025-05-14 10:22:33,195 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 75
+2025-05-14 10:22:33,195 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:33,196 - Low confidence (75) for std_id: 1
+2025-05-14 10:22:33,246 - Detected faces: 1
+2025-05-14 10:22:33,253 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:33,254 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:33,254 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:33,313 - Detected faces: 0
+2025-05-14 10:22:33,387 - Detected faces: 1
+2025-05-14 10:22:33,395 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 73
+2025-05-14 10:22:33,395 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:33,395 - Low confidence (73) for std_id: 1
+2025-05-14 10:22:33,447 - Detected faces: 0
+2025-05-14 10:22:33,520 - Detected faces: 1
+2025-05-14 10:22:33,530 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:33,530 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:33,530 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:33,572 - Detected faces: 1
+2025-05-14 10:22:33,580 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:33,580 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:33,580 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:33,653 - Detected faces: 1
+2025-05-14 10:22:33,661 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:33,661 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:33,662 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:33,713 - Detected faces: 1
+2025-05-14 10:22:33,720 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:33,720 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:33,720 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:33,777 - Detected faces: 0
+2025-05-14 10:22:33,851 - Detected faces: 0
+2025-05-14 10:22:33,915 - Detected faces: 0
+2025-05-14 10:22:33,982 - Detected faces: 0
+2025-05-14 10:22:34,051 - Detected faces: 0
+2025-05-14 10:22:34,116 - Detected faces: 1
+2025-05-14 10:22:34,125 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 75
+2025-05-14 10:22:34,125 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:34,125 - Low confidence (75) for std_id: 1
+2025-05-14 10:22:34,182 - Detected faces: 0
+2025-05-14 10:22:34,252 - Detected faces: 0
+2025-05-14 10:22:34,314 - Detected faces: 0
+2025-05-14 10:22:34,382 - Detected faces: 0
+2025-05-14 10:22:34,445 - Detected faces: 0
+2025-05-14 10:22:34,514 - Detected faces: 0
+2025-05-14 10:22:34,583 - Detected faces: 0
+2025-05-14 10:22:34,646 - Detected faces: 0
+2025-05-14 10:22:34,716 - Detected faces: 0
+2025-05-14 10:22:34,778 - Detected faces: 0
+2025-05-14 10:22:34,847 - Detected faces: 0
+2025-05-14 10:22:34,916 - Detected faces: 1
+2025-05-14 10:22:34,924 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:34,924 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:34,925 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:34,977 - Detected faces: 1
+2025-05-14 10:22:34,986 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:34,986 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:34,987 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:35,047 - Detected faces: 0
+2025-05-14 10:22:35,106 - Detected faces: 0
+2025-05-14 10:22:35,181 - Detected faces: 0
+2025-05-14 10:22:35,249 - Detected faces: 0
+2025-05-14 10:22:35,311 - Detected faces: 0
+2025-05-14 10:22:35,380 - Detected faces: 0
+2025-05-14 10:22:35,448 - Detected faces: 0
+2025-05-14 10:22:35,511 - Detected faces: 0
+2025-05-14 10:22:35,580 - Detected faces: 0
+2025-05-14 10:22:35,639 - Detected faces: 0
+2025-05-14 10:22:35,712 - Detected faces: 0
+2025-05-14 10:22:35,778 - Detected faces: 0
+2025-05-14 10:22:35,841 - Detected faces: 0
+2025-05-14 10:22:35,909 - Detected faces: 0
+2025-05-14 10:22:35,975 - Detected faces: 0
+2025-05-14 10:22:36,042 - Detected faces: 0
+2025-05-14 10:22:36,111 - Detected faces: 0
+2025-05-14 10:22:36,173 - Detected faces: 0
+2025-05-14 10:22:36,242 - Detected faces: 0
+2025-05-14 10:22:36,310 - Detected faces: 0
+2025-05-14 10:22:36,369 - Detected faces: 0
+2025-05-14 10:22:36,435 - Detected faces: 0
+2025-05-14 10:22:36,501 - Detected faces: 0
+2025-05-14 10:22:36,571 - Detected faces: 0
+2025-05-14 10:22:36,641 - Detected faces: 0
+2025-05-14 10:22:36,705 - Detected faces: 1
+2025-05-14 10:22:36,712 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:36,713 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:36,713 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:36,773 - Detected faces: 1
+2025-05-14 10:22:36,780 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 79
+2025-05-14 10:22:36,780 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:36,781 - Low confidence (79) for std_id: 1
+2025-05-14 10:22:36,835 - Detected faces: 1
+2025-05-14 10:22:36,847 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 79
+2025-05-14 10:22:36,847 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:36,848 - Low confidence (79) for std_id: 1
+2025-05-14 10:22:36,903 - Detected faces: 1
+2025-05-14 10:22:36,914 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 79
+2025-05-14 10:22:36,915 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:36,915 - Low confidence (79) for std_id: 1
+2025-05-14 10:22:36,973 - Detected faces: 1
+2025-05-14 10:22:36,981 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 77
+2025-05-14 10:22:36,981 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:36,981 - Low confidence (77) for std_id: 1
+2025-05-14 10:22:37,036 - Detected faces: 1
+2025-05-14 10:22:37,080 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 77
+2025-05-14 10:22:37,081 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:37,083 - Low confidence (77) for std_id: 1
+2025-05-14 10:22:37,201 - Detected faces: 1
+2025-05-14 10:22:37,282 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 76
+2025-05-14 10:22:37,283 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:37,284 - Low confidence (76) for std_id: 1
+2025-05-14 10:22:37,412 - Detected faces: 1
+2025-05-14 10:22:37,502 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 76
+2025-05-14 10:22:37,503 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:37,505 - Low confidence (76) for std_id: 1
+2025-05-14 10:22:37,642 - Detected faces: 1
+2025-05-14 10:22:37,729 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 77
+2025-05-14 10:22:37,731 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:37,733 - Low confidence (77) for std_id: 1
+2025-05-14 10:22:37,838 - Detected faces: 1
+2025-05-14 10:22:37,920 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 76
+2025-05-14 10:22:37,921 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:37,923 - Low confidence (76) for std_id: 1
+2025-05-14 10:22:38,038 - Detected faces: 1
+2025-05-14 10:22:38,121 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:38,123 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:38,125 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:38,237 - Detected faces: 1
+2025-05-14 10:22:38,319 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 75
+2025-05-14 10:22:38,320 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:38,322 - Low confidence (75) for std_id: 1
+2025-05-14 10:22:38,384 - Detected faces: 1
+2025-05-14 10:22:38,413 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:38,414 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:38,414 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:38,463 - Detected faces: 2
+2025-05-14 10:22:38,486 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:38,487 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:38,487 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:38,503 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 72
+2025-05-14 10:22:38,503 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:38,504 - Low confidence (72) for std_id: 1
+2025-05-14 10:22:38,547 - Detected faces: 1
+2025-05-14 10:22:38,570 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:38,571 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:38,571 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:38,601 - Detected faces: 1
+2025-05-14 10:22:38,610 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:38,610 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:38,610 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:38,633 - Detected faces: 1
+2025-05-14 10:22:38,640 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:38,640 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:38,641 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:38,696 - Detected faces: 1
+2025-05-14 10:22:38,703 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 75
+2025-05-14 10:22:38,704 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:38,704 - Low confidence (75) for std_id: 1
+2025-05-14 10:22:38,758 - Detected faces: 1
+2025-05-14 10:22:38,767 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:38,767 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:38,767 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:38,820 - Detected faces: 1
+2025-05-14 10:22:38,828 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:38,828 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:38,828 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:38,904 - Detected faces: 1
+2025-05-14 10:22:38,912 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 75
+2025-05-14 10:22:38,912 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:38,912 - Low confidence (75) for std_id: 1
+2025-05-14 10:22:38,966 - Detected faces: 1
+2025-05-14 10:22:38,974 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:38,974 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:38,974 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:39,034 - Detected faces: 1
+2025-05-14 10:22:39,041 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:39,041 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:39,041 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:39,099 - Detected faces: 1
+2025-05-14 10:22:39,106 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:39,106 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:39,107 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:39,167 - Detected faces: 1
+2025-05-14 10:22:39,174 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:39,174 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:39,175 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:39,230 - Detected faces: 1
+2025-05-14 10:22:39,238 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:39,238 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:39,238 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:39,295 - Detected faces: 1
+2025-05-14 10:22:39,303 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 75
+2025-05-14 10:22:39,303 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:39,303 - Low confidence (75) for std_id: 1
+2025-05-14 10:22:39,368 - Detected faces: 1
+2025-05-14 10:22:39,376 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 75
+2025-05-14 10:22:39,376 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:39,377 - Low confidence (75) for std_id: 1
+2025-05-14 10:22:39,427 - Detected faces: 1
+2025-05-14 10:22:39,434 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:39,434 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:39,435 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:39,501 - Detected faces: 1
+2025-05-14 10:22:39,508 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 75
+2025-05-14 10:22:39,509 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:39,509 - Low confidence (75) for std_id: 1
+2025-05-14 10:22:39,562 - Detected faces: 1
+2025-05-14 10:22:39,570 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:39,570 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:39,571 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:39,633 - Detected faces: 2
+2025-05-14 10:22:39,640 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 72
+2025-05-14 10:22:39,641 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:39,641 - Low confidence (72) for std_id: 1
+2025-05-14 10:22:39,648 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 75
+2025-05-14 10:22:39,648 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:39,649 - Low confidence (75) for std_id: 1
+2025-05-14 10:22:39,688 - Detected faces: 1
+2025-05-14 10:22:39,697 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 75
+2025-05-14 10:22:39,697 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:39,697 - Low confidence (75) for std_id: 1
+2025-05-14 10:22:39,746 - Detected faces: 1
+2025-05-14 10:22:39,754 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 75
+2025-05-14 10:22:39,754 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:39,754 - Low confidence (75) for std_id: 1
+2025-05-14 10:22:39,835 - Detected faces: 1
+2025-05-14 10:22:39,846 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 75
+2025-05-14 10:22:39,846 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:39,847 - Low confidence (75) for std_id: 1
+2025-05-14 10:22:39,895 - Detected faces: 1
+2025-05-14 10:22:39,903 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 75
+2025-05-14 10:22:39,903 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:39,903 - Low confidence (75) for std_id: 1
+2025-05-14 10:22:39,963 - Detected faces: 1
+2025-05-14 10:22:39,970 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 75
+2025-05-14 10:22:39,970 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:39,971 - Low confidence (75) for std_id: 1
+2025-05-14 10:22:40,031 - Detected faces: 1
+2025-05-14 10:22:40,038 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 75
+2025-05-14 10:22:40,038 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:40,038 - Low confidence (75) for std_id: 1
+2025-05-14 10:22:40,094 - Detected faces: 1
+2025-05-14 10:22:40,101 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 75
+2025-05-14 10:22:40,101 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:40,102 - Low confidence (75) for std_id: 1
+2025-05-14 10:22:40,164 - Detected faces: 1
+2025-05-14 10:22:40,171 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 76
+2025-05-14 10:22:40,171 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:40,172 - Low confidence (76) for std_id: 1
+2025-05-14 10:22:40,231 - Detected faces: 1
+2025-05-14 10:22:40,238 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 75
+2025-05-14 10:22:40,238 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:40,238 - Low confidence (75) for std_id: 1
+2025-05-14 10:22:40,294 - Detected faces: 1
+2025-05-14 10:22:40,301 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 75
+2025-05-14 10:22:40,302 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:40,302 - Low confidence (75) for std_id: 1
+2025-05-14 10:22:40,361 - Detected faces: 1
+2025-05-14 10:22:40,369 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 75
+2025-05-14 10:22:40,369 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:40,369 - Low confidence (75) for std_id: 1
+2025-05-14 10:22:40,424 - Detected faces: 1
+2025-05-14 10:22:40,432 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 75
+2025-05-14 10:22:40,432 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:40,432 - Low confidence (75) for std_id: 1
+2025-05-14 10:22:40,494 - Detected faces: 1
+2025-05-14 10:22:40,501 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 75
+2025-05-14 10:22:40,501 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:40,502 - Low confidence (75) for std_id: 1
+2025-05-14 10:22:40,563 - Detected faces: 1
+2025-05-14 10:22:40,574 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 75
+2025-05-14 10:22:40,574 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:40,575 - Low confidence (75) for std_id: 1
+2025-05-14 10:22:40,621 - Detected faces: 1
+2025-05-14 10:22:40,628 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 75
+2025-05-14 10:22:40,628 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:40,629 - Low confidence (75) for std_id: 1
+2025-05-14 10:22:40,694 - Detected faces: 1
+2025-05-14 10:22:40,701 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 75
+2025-05-14 10:22:40,701 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:40,702 - Low confidence (75) for std_id: 1
+2025-05-14 10:22:40,762 - Detected faces: 1
+2025-05-14 10:22:40,769 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:40,769 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:40,770 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:40,890 - Detected faces: 1
+2025-05-14 10:22:40,966 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 75
+2025-05-14 10:22:40,968 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:40,970 - Low confidence (75) for std_id: 1
+2025-05-14 10:22:41,076 - Detected faces: 1
+2025-05-14 10:22:41,154 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 76
+2025-05-14 10:22:41,155 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:41,158 - Low confidence (76) for std_id: 1
+2025-05-14 10:22:41,271 - Detected faces: 1
+2025-05-14 10:22:41,347 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 75
+2025-05-14 10:22:41,348 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:41,351 - Low confidence (75) for std_id: 1
+2025-05-14 10:22:41,460 - Detected faces: 1
+2025-05-14 10:22:41,537 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 75
+2025-05-14 10:22:41,538 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:41,540 - Low confidence (75) for std_id: 1
+2025-05-14 10:22:41,668 - Detected faces: 1
+2025-05-14 10:22:41,741 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 71
+2025-05-14 10:22:41,742 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:41,744 - Low confidence (71) for std_id: 1
+2025-05-14 10:22:41,863 - Detected faces: 0
+2025-05-14 10:22:41,976 - Detected faces: 1
+2025-05-14 10:22:42,056 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:42,057 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:42,060 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:42,180 - Detected faces: 1
+2025-05-14 10:22:42,262 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 75
+2025-05-14 10:22:42,263 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:42,265 - Low confidence (75) for std_id: 1
+2025-05-14 10:22:42,378 - Detected faces: 1
+2025-05-14 10:22:42,450 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 75
+2025-05-14 10:22:42,450 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:42,451 - Low confidence (75) for std_id: 1
+2025-05-14 10:22:42,499 - Detected faces: 1
+2025-05-14 10:22:42,512 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 76
+2025-05-14 10:22:42,513 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:42,513 - Low confidence (76) for std_id: 1
+2025-05-14 10:22:42,551 - Detected faces: 1
+2025-05-14 10:22:42,567 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 77
+2025-05-14 10:22:42,568 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:42,568 - Low confidence (77) for std_id: 1
+2025-05-14 10:22:42,613 - Detected faces: 1
+2025-05-14 10:22:42,637 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 77
+2025-05-14 10:22:42,637 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:42,637 - Low confidence (77) for std_id: 1
+2025-05-14 10:22:42,683 - Detected faces: 1
+2025-05-14 10:22:42,700 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 75
+2025-05-14 10:22:42,701 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:42,701 - Low confidence (75) for std_id: 1
+2025-05-14 10:22:42,726 - Detected faces: 1
+2025-05-14 10:22:42,733 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 76
+2025-05-14 10:22:42,733 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:42,734 - Low confidence (76) for std_id: 1
+2025-05-14 10:22:42,753 - Detected faces: 1
+2025-05-14 10:22:42,760 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 73
+2025-05-14 10:22:42,761 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:42,761 - Low confidence (73) for std_id: 1
+2025-05-14 10:22:42,822 - Detected faces: 1
+2025-05-14 10:22:42,829 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 73
+2025-05-14 10:22:42,829 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:42,830 - Low confidence (73) for std_id: 1
+2025-05-14 10:22:42,885 - Detected faces: 1
+2025-05-14 10:22:42,892 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 73
+2025-05-14 10:22:42,893 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:42,893 - Low confidence (73) for std_id: 1
+2025-05-14 10:22:42,953 - Detected faces: 1
+2025-05-14 10:22:42,960 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:42,961 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:42,961 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:43,018 - Detected faces: 1
+2025-05-14 10:22:43,025 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:43,026 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:43,026 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:43,085 - Detected faces: 1
+2025-05-14 10:22:43,092 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 73
+2025-05-14 10:22:43,092 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:43,093 - Low confidence (73) for std_id: 1
+2025-05-14 10:22:43,155 - Detected faces: 1
+2025-05-14 10:22:43,162 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:43,163 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:43,163 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:43,216 - Detected faces: 1
+2025-05-14 10:22:43,223 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 72
+2025-05-14 10:22:43,223 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:43,223 - Low confidence (72) for std_id: 1
+2025-05-14 10:22:43,285 - Detected faces: 1
+2025-05-14 10:22:43,293 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 72
+2025-05-14 10:22:43,294 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:43,294 - Low confidence (72) for std_id: 1
+2025-05-14 10:22:43,348 - Detected faces: 1
+2025-05-14 10:22:43,355 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:43,355 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:43,356 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:43,419 - Detected faces: 1
+2025-05-14 10:22:43,426 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 73
+2025-05-14 10:22:43,426 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:43,427 - Low confidence (73) for std_id: 1
+2025-05-14 10:22:43,484 - Detected faces: 1
+2025-05-14 10:22:43,491 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:43,492 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:43,492 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:43,549 - Detected faces: 1
+2025-05-14 10:22:43,556 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 73
+2025-05-14 10:22:43,556 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:43,556 - Low confidence (73) for std_id: 1
+2025-05-14 10:22:43,617 - Detected faces: 1
+2025-05-14 10:22:43,624 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 73
+2025-05-14 10:22:43,625 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:43,625 - Low confidence (73) for std_id: 1
+2025-05-14 10:22:43,686 - Detected faces: 1
+2025-05-14 10:22:43,695 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 72
+2025-05-14 10:22:43,695 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:43,696 - Low confidence (72) for std_id: 1
+2025-05-14 10:22:43,744 - Detected faces: 1
+2025-05-14 10:22:43,750 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 72
+2025-05-14 10:22:43,751 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:43,751 - Low confidence (72) for std_id: 1
+2025-05-14 10:22:43,820 - Detected faces: 1
+2025-05-14 10:22:43,827 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 73
+2025-05-14 10:22:43,827 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:43,828 - Low confidence (73) for std_id: 1
+2025-05-14 10:22:43,878 - Detected faces: 1
+2025-05-14 10:22:43,886 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:43,886 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:43,886 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:43,949 - Detected faces: 1
+2025-05-14 10:22:43,956 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 73
+2025-05-14 10:22:43,956 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:43,956 - Low confidence (73) for std_id: 1
+2025-05-14 10:22:44,014 - Detected faces: 0
+2025-05-14 10:22:44,079 - Detected faces: 0
+2025-05-14 10:22:44,137 - Detected faces: 1
+2025-05-14 10:22:44,146 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 77
+2025-05-14 10:22:44,146 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:44,147 - Low confidence (77) for std_id: 1
+2025-05-14 10:22:44,210 - Detected faces: 1
+2025-05-14 10:22:44,222 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 76
+2025-05-14 10:22:44,222 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:44,223 - Low confidence (76) for std_id: 1
+2025-05-14 10:22:44,282 - Detected faces: 1
+2025-05-14 10:22:44,294 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:44,295 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:44,295 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:44,349 - Detected faces: 1
+2025-05-14 10:22:44,359 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 77
+2025-05-14 10:22:44,360 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:44,360 - Low confidence (77) for std_id: 1
+2025-05-14 10:22:44,415 - Detected faces: 1
+2025-05-14 10:22:44,422 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 76
+2025-05-14 10:22:44,423 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:44,423 - Low confidence (76) for std_id: 1
+2025-05-14 10:22:44,482 - Detected faces: 1
+2025-05-14 10:22:44,490 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 75
+2025-05-14 10:22:44,490 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:44,490 - Low confidence (75) for std_id: 1
+2025-05-14 10:22:44,553 - Detected faces: 1
+2025-05-14 10:22:44,560 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 75
+2025-05-14 10:22:44,560 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:44,561 - Low confidence (75) for std_id: 1
+2025-05-14 10:22:44,610 - Detected faces: 1
+2025-05-14 10:22:44,618 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 75
+2025-05-14 10:22:44,618 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:44,618 - Low confidence (75) for std_id: 1
+2025-05-14 10:22:44,680 - Detected faces: 1
+2025-05-14 10:22:44,688 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 75
+2025-05-14 10:22:44,688 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:44,689 - Low confidence (75) for std_id: 1
+2025-05-14 10:22:44,746 - Detected faces: 1
+2025-05-14 10:22:44,753 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 75
+2025-05-14 10:22:44,754 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:44,754 - Low confidence (75) for std_id: 1
+2025-05-14 10:22:44,816 - Detected faces: 1
+2025-05-14 10:22:44,828 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:44,828 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:44,828 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:44,883 - Detected faces: 1
+2025-05-14 10:22:44,895 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:44,895 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:44,895 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:44,945 - Detected faces: 1
+2025-05-14 10:22:44,953 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:44,953 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:44,953 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:45,015 - Detected faces: 1
+2025-05-14 10:22:45,022 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:45,023 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:45,023 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:45,079 - Detected faces: 1
+2025-05-14 10:22:45,086 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 73
+2025-05-14 10:22:45,086 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:45,086 - Low confidence (73) for std_id: 1
+2025-05-14 10:22:45,149 - Detected faces: 1
+2025-05-14 10:22:45,157 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:45,157 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:45,158 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:45,215 - Detected faces: 1
+2025-05-14 10:22:45,222 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:45,223 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:45,223 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:45,277 - Detected faces: 1
+2025-05-14 10:22:45,284 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:45,284 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:45,285 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:45,349 - Detected faces: 2
+2025-05-14 10:22:45,357 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 75
+2025-05-14 10:22:45,357 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:45,357 - Low confidence (75) for std_id: 1
+2025-05-14 10:22:45,365 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 73
+2025-05-14 10:22:45,365 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:45,365 - Low confidence (73) for std_id: 1
+2025-05-14 10:22:45,407 - Detected faces: 2
+2025-05-14 10:22:45,414 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 75
+2025-05-14 10:22:45,415 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:45,415 - Low confidence (75) for std_id: 1
+2025-05-14 10:22:45,421 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 72
+2025-05-14 10:22:45,422 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:45,422 - Low confidence (72) for std_id: 1
+2025-05-14 10:22:45,479 - Detected faces: 2
+2025-05-14 10:22:45,490 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:45,491 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:45,491 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:45,501 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 71
+2025-05-14 10:22:45,501 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:45,501 - Low confidence (71) for std_id: 1
+2025-05-14 10:22:45,541 - Detected faces: 2
+2025-05-14 10:22:45,549 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:45,549 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:45,549 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:45,556 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 71
+2025-05-14 10:22:45,556 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:45,556 - Low confidence (71) for std_id: 1
+2025-05-14 10:22:45,602 - Detected faces: 2
+2025-05-14 10:22:45,610 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:45,610 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:45,611 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:45,617 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 70
+2025-05-14 10:22:45,618 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:45,618 - Low confidence (70) for std_id: 1
+2025-05-14 10:22:45,676 - Detected faces: 2
+2025-05-14 10:22:45,683 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:45,683 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:45,684 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:45,690 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 69
+2025-05-14 10:22:45,691 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:45,691 - Low confidence (69) for std_id: 1
+2025-05-14 10:22:45,744 - Detected faces: 2
+2025-05-14 10:22:45,752 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:45,752 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:45,752 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:45,759 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 70
+2025-05-14 10:22:45,759 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:45,759 - Low confidence (70) for std_id: 1
+2025-05-14 10:22:45,805 - Detected faces: 2
+2025-05-14 10:22:45,812 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:45,812 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:45,813 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:45,819 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 69
+2025-05-14 10:22:45,819 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:45,819 - Low confidence (69) for std_id: 1
+2025-05-14 10:22:45,881 - Detected faces: 2
+2025-05-14 10:22:45,893 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 75
+2025-05-14 10:22:45,893 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:45,894 - Low confidence (75) for std_id: 1
+2025-05-14 10:22:45,901 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 69
+2025-05-14 10:22:45,901 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:45,902 - Low confidence (69) for std_id: 1
+2025-05-14 10:22:45,936 - Detected faces: 2
+2025-05-14 10:22:45,944 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 75
+2025-05-14 10:22:45,944 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:45,944 - Low confidence (75) for std_id: 1
+2025-05-14 10:22:45,951 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 70
+2025-05-14 10:22:45,951 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:45,951 - Low confidence (70) for std_id: 1
+2025-05-14 10:22:46,009 - Detected faces: 1
+2025-05-14 10:22:46,016 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 75
+2025-05-14 10:22:46,016 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:46,016 - Low confidence (75) for std_id: 1
+2025-05-14 10:22:46,083 - Detected faces: 2
+2025-05-14 10:22:46,094 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:46,095 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:46,095 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:46,105 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 70
+2025-05-14 10:22:46,106 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:46,106 - Low confidence (70) for std_id: 1
+2025-05-14 10:22:46,126 - Detected faces: 2
+2025-05-14 10:22:46,135 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:46,135 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:46,136 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:46,143 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 71
+2025-05-14 10:22:46,143 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:46,143 - Low confidence (71) for std_id: 1
+2025-05-14 10:22:46,216 - Detected faces: 1
+2025-05-14 10:22:46,224 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 75
+2025-05-14 10:22:46,225 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:46,225 - Low confidence (75) for std_id: 1
+2025-05-14 10:22:46,278 - Detected faces: 2
+2025-05-14 10:22:46,289 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:46,290 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:46,290 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:46,298 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 69
+2025-05-14 10:22:46,298 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:46,299 - Low confidence (69) for std_id: 1
+2025-05-14 10:22:46,338 - Detected faces: 1
+2025-05-14 10:22:46,348 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:46,348 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:46,349 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:46,411 - Detected faces: 2
+2025-05-14 10:22:46,419 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:46,420 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:46,420 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:46,428 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 70
+2025-05-14 10:22:46,428 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:46,428 - Low confidence (70) for std_id: 1
+2025-05-14 10:22:46,467 - Detected faces: 1
+2025-05-14 10:22:46,475 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:46,475 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:46,476 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:46,543 - Detected faces: 2
+2025-05-14 10:22:46,551 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:46,551 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:46,551 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:46,558 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 70
+2025-05-14 10:22:46,558 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:46,558 - Low confidence (70) for std_id: 1
+2025-05-14 10:22:46,607 - Detected faces: 1
+2025-05-14 10:22:46,614 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:46,615 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:46,615 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:46,676 - Detected faces: 1
+2025-05-14 10:22:46,683 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:46,683 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:46,684 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:46,745 - Detected faces: 1
+2025-05-14 10:22:46,755 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:46,755 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:46,755 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:46,806 - Detected faces: 1
+2025-05-14 10:22:46,813 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:46,813 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:46,814 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:46,856 - Detected faces: 1
+2025-05-14 10:22:46,864 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:46,864 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:46,865 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:46,946 - Detected faces: 1
+2025-05-14 10:22:46,953 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 73
+2025-05-14 10:22:46,953 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:46,954 - Low confidence (73) for std_id: 1
+2025-05-14 10:22:47,008 - Detected faces: 1
+2025-05-14 10:22:47,019 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 73
+2025-05-14 10:22:47,020 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:47,020 - Low confidence (73) for std_id: 1
+2025-05-14 10:22:47,073 - Detected faces: 1
+2025-05-14 10:22:47,081 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 73
+2025-05-14 10:22:47,082 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:47,082 - Low confidence (73) for std_id: 1
+2025-05-14 10:22:47,144 - Detected faces: 1
+2025-05-14 10:22:47,155 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 73
+2025-05-14 10:22:47,155 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:47,156 - Low confidence (73) for std_id: 1
+2025-05-14 10:22:47,203 - Detected faces: 1
+2025-05-14 10:22:47,215 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:47,215 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:47,216 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:47,277 - Detected faces: 2
+2025-05-14 10:22:47,285 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 73
+2025-05-14 10:22:47,285 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:47,286 - Low confidence (73) for std_id: 1
+2025-05-14 10:22:47,293 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 71
+2025-05-14 10:22:47,293 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:47,293 - Low confidence (71) for std_id: 1
+2025-05-14 10:22:47,330 - Detected faces: 1
+2025-05-14 10:22:47,337 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:47,337 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:47,337 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:47,410 - Detected faces: 1
+2025-05-14 10:22:47,418 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 73
+2025-05-14 10:22:47,418 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:47,418 - Low confidence (73) for std_id: 1
+2025-05-14 10:22:47,466 - Detected faces: 1
+2025-05-14 10:22:47,477 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:47,478 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:47,478 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:47,542 - Detected faces: 1
+2025-05-14 10:22:47,550 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:47,550 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:47,551 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:47,608 - Detected faces: 2
+2025-05-14 10:22:47,615 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 71
+2025-05-14 10:22:47,616 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:47,616 - Low confidence (71) for std_id: 1
+2025-05-14 10:22:47,623 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:47,623 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:47,624 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:47,659 - Detected faces: 1
+2025-05-14 10:22:47,668 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:47,668 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:47,669 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:47,745 - Detected faces: 1
+2025-05-14 10:22:47,752 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:47,753 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:47,753 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:47,805 - Detected faces: 1
+2025-05-14 10:22:47,813 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 75
+2025-05-14 10:22:47,813 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:47,814 - Low confidence (75) for std_id: 1
+2025-05-14 10:22:47,878 - Detected faces: 2
+2025-05-14 10:22:47,886 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:47,886 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:47,887 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:47,894 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 71
+2025-05-14 10:22:47,894 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:47,894 - Low confidence (71) for std_id: 1
+2025-05-14 10:22:47,923 - Detected faces: 2
+2025-05-14 10:22:47,931 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 73
+2025-05-14 10:22:47,931 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:47,932 - Low confidence (73) for std_id: 1
+2025-05-14 10:22:47,939 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 72
+2025-05-14 10:22:47,939 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:47,939 - Low confidence (72) for std_id: 1
+2025-05-14 10:22:48,006 - Detected faces: 2
+2025-05-14 10:22:48,014 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:48,014 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:48,014 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:48,022 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 72
+2025-05-14 10:22:48,022 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:48,022 - Low confidence (72) for std_id: 1
+2025-05-14 10:22:48,061 - Detected faces: 1
+2025-05-14 10:22:48,069 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 73
+2025-05-14 10:22:48,069 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:48,070 - Low confidence (73) for std_id: 1
+2025-05-14 10:22:48,150 - Detected faces: 1
+2025-05-14 10:22:48,160 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 73
+2025-05-14 10:22:48,161 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:48,161 - Low confidence (73) for std_id: 1
+2025-05-14 10:22:48,197 - Detected faces: 1
+2025-05-14 10:22:48,205 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 72
+2025-05-14 10:22:48,205 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:48,205 - Low confidence (72) for std_id: 1
+2025-05-14 10:22:48,277 - Detected faces: 1
+2025-05-14 10:22:48,286 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 73
+2025-05-14 10:22:48,286 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:48,287 - Low confidence (73) for std_id: 1
+2025-05-14 10:22:48,340 - Detected faces: 2
+2025-05-14 10:22:48,349 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 73
+2025-05-14 10:22:48,350 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:48,350 - Low confidence (73) for std_id: 1
+2025-05-14 10:22:48,358 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 71
+2025-05-14 10:22:48,358 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:48,359 - Low confidence (71) for std_id: 1
+2025-05-14 10:22:48,386 - Detected faces: 1
+2025-05-14 10:22:48,393 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 73
+2025-05-14 10:22:48,393 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:48,394 - Low confidence (73) for std_id: 1
+2025-05-14 10:22:48,477 - Detected faces: 2
+2025-05-14 10:22:48,484 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 73
+2025-05-14 10:22:48,484 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:48,484 - Low confidence (73) for std_id: 1
+2025-05-14 10:22:48,491 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 71
+2025-05-14 10:22:48,491 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:48,491 - Low confidence (71) for std_id: 1
+2025-05-14 10:22:48,520 - Detected faces: 1
+2025-05-14 10:22:48,527 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:48,528 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:48,528 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:48,609 - Detected faces: 1
+2025-05-14 10:22:48,616 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 72
+2025-05-14 10:22:48,616 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:48,616 - Low confidence (72) for std_id: 1
+2025-05-14 10:22:48,671 - Detected faces: 1
+2025-05-14 10:22:48,679 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 74
+2025-05-14 10:22:48,679 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:48,679 - Low confidence (74) for std_id: 1
+2025-05-14 10:22:48,738 - Detected faces: 1
+2025-05-14 10:22:48,749 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 73
+2025-05-14 10:22:48,749 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:48,749 - Low confidence (73) for std_id: 1
+2025-05-14 10:22:48,801 - Detected faces: 1
+2025-05-14 10:22:48,808 - Predicted std_id: 1, Type: <class 'int'>, Confidence: 73
+2025-05-14 10:22:48,808 - Cache hit for std_id: 1, Name: ramesshhh
+2025-05-14 10:22:48,808 - Low confidence (73) for std_id: 1
